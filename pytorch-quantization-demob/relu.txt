@@ -1,0 +1,18 @@
+	if (layer_Num==0)begin
+		always@(posedge clk or negedge rst_n)
+            if (!rst_n)
+                feature_out_hidden <={out_dataWidth{1'b0}};
+            else if (clk_en)
+                feature_out_hidden <= (feature_with_decimal>>10) + (feature_with_decimal>>11) + (feature_with_decimal>>13) + (feature_with_decimal>>15);end
+	else if (layer_Num==2)begin
+		always@(posedge clk or negedge rst_n)
+            if (!rst_n)
+                feature_out_hidden <={out_dataWidth{1'b0}};
+            else if (clk_en)
+                feature_out_hidden <= (feature_with_decimal>>10) + (feature_with_decimal>>11) + (feature_with_decimal>>12) + (feature_with_decimal>>13);end
+	else if (layer_Num==4)begin
+		always@(posedge clk or negedge rst_n)
+            if (!rst_n)
+                feature_out_hidden <={out_dataWidth{1'b0}};
+            else if (clk_en)
+                feature_out_hidden <= (feature_with_decimal>>9) + (feature_with_decimal>>11) + (feature_with_decimal>>12) + (feature_with_decimal>>13);end

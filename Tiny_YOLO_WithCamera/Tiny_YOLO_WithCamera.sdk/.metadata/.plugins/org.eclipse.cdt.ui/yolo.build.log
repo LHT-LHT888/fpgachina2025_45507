@@ -1,0 +1,38 @@
+19:23:37 **** Incremental Build of configuration Debug for project yolo ****
+make all 
+'Building file: ../src/sd_driver.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -I../../yolo_bsp/psu_cortexa53_0/include -I"D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Include" -c -fmessage-length=0 -MT"src/sd_driver.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/sd_driver.d" -MT"src/sd_driver.o" -o "src/sd_driver.o" "../src/sd_driver.c"
+../src/sd_driver.c: In function 'int sd_init()':
+../src/sd_driver.c:11:16: warning: ISO C++ forbids converting a string constant to 'TCHAR*' {aka 'char*'} [-Wwrite-strings]
+  TCHAR *Path = "1:/"; // SD1
+                ^~~~~
+'Finished building: ../src/sd_driver.c'
+' '
+'Building file: ../src/yolo_sys.cpp'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -I../../yolo_bsp/psu_cortexa53_0/include -I"D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Include" -c -fmessage-length=0 -MT"src/yolo_sys.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/yolo_sys.d" -MT"src/yolo_sys.o" -o "src/yolo_sys.o" "../src/yolo_sys.cpp"
+In file included from ../src/yolo_sys.cpp:15:
+../../yolo_bsp/psu_cortexa53_0/include/xtime_l.h:87:70: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+                                                                      ^
+'Finished building: ../src/yolo_sys.cpp'
+' '
+'Building target: yolo.elf'
+'Invoking: ARM v8 g++ linker'
+aarch64-none-elf-g++ -Wl,-T -Wl,../src/lscript.ld -L../../standalone_bsp_0/psu_cortexa53_0/lib -o "yolo.elf"  ./src/sd_driver.o ./src/yolo_sys.o   -lxilffs -Wl,--start-group,-lxil,-lgcc,-lc,-lstdc++,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: ./src/yolo_sys.o: in function `init_yolo_yolo()':
+D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:102: undefined reference to `XYolo_yolo_top_LookupConfig'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:105: undefined reference to `XYolo_yolo_top_CfgInitialize'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: ./src/yolo_sys.o: in function `set_yolo_yolo(unsigned int, unsigned int, unsigned int)':
+D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:241: undefined reference to `XYolo_yolo_top_Set_activate_en_V'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:242: undefined reference to `XYolo_yolo_top_Set_input_h_V'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:243: undefined reference to `XYolo_yolo_top_Set_input_w_V'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: ./src/yolo_sys.o: in function `forward_layer_group(layer_group)':
+D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:410: undefined reference to `XYolo_yolo_top_Start'
+d:/xilinx/sdk/2019.1/gnu/aarch64/nt/aarch64-none/bin/../lib/gcc/aarch64-none-elf/8.2.0/../../../../aarch64-none-elf/bin/ld.exe: D:\zhuomian\1\1.1\1.1.1\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.sdk\yolo\Debug/../src/yolo_sys.cpp:475: undefined reference to `XYolo_yolo_top_IsDone'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:50: yolo.elf] Error 1
+
+19:23:39 Build Finished (took 1s.873ms)
+

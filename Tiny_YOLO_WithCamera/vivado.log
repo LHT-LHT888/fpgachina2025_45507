@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Oct 21 11:19:35 2024
+# Process ID: 11004
+# Current directory: D:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15828 D:\JiaHongZhang\project\xilinx\Tiny_YOLO_WithCamera\Tiny_YOLO_WithCamera.xpr
+# Log file: D:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera/vivado.log
+# Journal file: D:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera/Tiny_YOLO_WithCamera.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera/Tiny_YOLO_WithCamera.ip_user_files'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/JiaHongZhang/project/xilinx/ov5640_RGB24'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2019.1/data/ip'.
+WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:hls:yolo_yolo_top:1.0'. The one found in IP location 'd:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera/Tiny_YOLO_WithCamera.ip_user_files' will take precedence over the same IP in location d:/JiaHongZhang/project/xilinx/Tiny_YOLO_WithCamera/Tiny_YOLO_WithCamera.ip_user_files/xilinx_com_hls_yolo_yolo_top_1_0
+open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 845.672 ; gain = 193.520
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 21 11:22:45 2024...

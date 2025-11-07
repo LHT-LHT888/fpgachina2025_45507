@@ -1,0 +1,26 @@
+10:19:34 **** Auto Build of configuration Debug for project DramTest ****
+make all 
+'Building file: ../src/memorytest.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/memorytest.o" -I../../DramTest_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/memorytest.d" -MT"src/memorytest.o" -o "src/memorytest.o" "../src/memorytest.c"
+'Finished building: ../src/memorytest.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -I../../DramTest_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: DramTest.elf'
+'Invoking: ARM v8 gcc linker'
+aarch64-none-elf-gcc -Wl,-T -Wl,../src/lscript.ld -L../../DramTest_bsp/psu_cortexa53_0/lib -o "DramTest.elf"  ./src/memory_config_g.o ./src/memorytest.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: DramTest.elf'
+' '
+'Invoking: ARM v8 Print Size'
+aarch64-none-elf-size DramTest.elf  |tee "DramTest.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  38684	   2512	  12552	  53748	   d1f4	DramTest.elf
+'Finished building: DramTest.elf.size'
+' '
+
+10:19:39 Build Finished (took 5s.227ms)
+

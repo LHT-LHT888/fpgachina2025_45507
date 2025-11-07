@@ -1,0 +1,96 @@
+19:21:38 **** Build of configuration Debug for project camera ****
+make all 
+'Building file: ../src/uart/uart.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/uart/uart.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/uart/uart.d" -MT"src/uart/uart.o" -o "src/uart/uart.o" "../src/uart/uart.c"
+'Finished building: ../src/uart/uart.c'
+' '
+'Building file: ../src/sys_intr/sys_intr.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/sys_intr/sys_intr.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/sys_intr/sys_intr.d" -MT"src/sys_intr/sys_intr.o" -o "src/sys_intr/sys_intr.o" "../src/sys_intr/sys_intr.c"
+'Finished building: ../src/sys_intr/sys_intr.c'
+' '
+'Building file: ../src/ov5640/ov5640_init.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ov5640/ov5640_init.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/ov5640/ov5640_init.d" -MT"src/ov5640/ov5640_init.o" -o "src/ov5640/ov5640_init.o" "../src/ov5640/ov5640_init.c"
+'Finished building: ../src/ov5640/ov5640_init.c'
+' '
+'Building file: ../src/network/sd_driver.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/network/sd_driver.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/network/sd_driver.d" -MT"src/network/sd_driver.o" -o "src/network/sd_driver.o" "../src/network/sd_driver.c"
+../src/network/sd_driver.c: In function 'int sd_init()':
+../src/network/sd_driver.c:11:16: warning: ISO C++ forbids converting a string constant to 'TCHAR*' {aka 'char*'} [-Wwrite-strings]
+  TCHAR *Path = "1:/"; // SD1
+                ^~~~~
+'Finished building: ../src/network/sd_driver.c'
+' '
+'Building file: ../src/network/yolo_sys.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/network/yolo_sys.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/network/yolo_sys.d" -MT"src/network/yolo_sys.o" -o "src/network/yolo_sys.o" "../src/network/yolo_sys.c"
+In file included from ../src/network/yolo_sys.c:15:
+../../camera_bsp/psu_cortexa53_0/include/xtime_l.h:87:70: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+                                                                      ^
+'Finished building: ../src/network/yolo_sys.c'
+' '
+'Building file: ../src/emio_sccb_cfg/emio_sccb_cfg.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/emio_sccb_cfg/emio_sccb_cfg.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/emio_sccb_cfg/emio_sccb_cfg.d" -MT"src/emio_sccb_cfg/emio_sccb_cfg.o" -o "src/emio_sccb_cfg/emio_sccb_cfg.o" "../src/emio_sccb_cfg/emio_sccb_cfg.c"
+'Finished building: ../src/emio_sccb_cfg/emio_sccb_cfg.c'
+' '
+'Building file: ../src/axi_vdma/axi_vdma.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/axi_vdma/axi_vdma.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/axi_vdma/axi_vdma.d" -MT"src/axi_vdma/axi_vdma.o" -o "src/axi_vdma/axi_vdma.o" "../src/axi_vdma/axi_vdma.c"
+../src/axi_vdma/axi_vdma.c: In function 'int AxiVdmaStartByReg(VdmaConfig_S)':
+../src/axi_vdma/axi_vdma.c:86:24: warning: unused variable 'FrameCfgPtr' [-Wunused-variable]
+  XAxiVdma_FrameCounter FrameCfgPtr;
+                        ^~~~~~~~~~~
+'Finished building: ../src/axi_vdma/axi_vdma.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'int main()':
+../src/main.c:117:35: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+      memcpy((void*)result, (void*)resultAddr, sizeof(result));
+                                   ^~~~~~~~~~
+'Finished building: ../src/main.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../src/udp_perf_server.c'
+'Invoking: ARM v8 g++ compiler'
+aarch64-none-elf-g++ -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/udp_perf_server.o" -I../../camera_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/udp_perf_server.d" -MT"src/udp_perf_server.o" -o "src/udp_perf_server.o" "../src/udp_perf_server.c"
+../src/udp_perf_server.c: In function 'void print_ip_settings(ip_addr_t*, ip_addr_t*, ip_addr_t*)':
+../src/udp_perf_server.c:106:37: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+      print_ip("Board IP:       ", ip);
+                                     ^
+../src/udp_perf_server.c:107:39: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+      print_ip("Netmask :       ", mask);
+                                       ^
+../src/udp_perf_server.c:108:37: warning: ISO C++ forbids converting a string constant to 'char*' [-Wwrite-strings]
+      print_ip("Gateway :       ", gw);
+                                     ^
+../src/udp_perf_server.c: At global scope:
+../src/udp_perf_server.c:111:13: warning: 'void assign_default_ip(ip_addr_t*, ip_addr_t*, ip_addr_t*)' defined but not used [-Wunused-function]
+ static void assign_default_ip(ip_addr_t *ip, ip_addr_t *mask, ip_addr_t *gw)
+             ^~~~~~~~~~~~~~~~~
+'Finished building: ../src/udp_perf_server.c'
+' '
+'Building target: camera.elf'
+'Invoking: ARM v8 g++ linker'
+aarch64-none-elf-g++ -Wl,-T -Wl,../src/lscript.ld -L../../camera_bsp/psu_cortexa53_0/lib -o "camera.elf"  ./src/uart/uart.o  ./src/sys_intr/sys_intr.o  ./src/ov5640/ov5640_init.o  ./src/network/sd_driver.o ./src/network/yolo_sys.o  ./src/emio_sccb_cfg/emio_sccb_cfg.o  ./src/axi_vdma/axi_vdma.o  ./src/main.o ./src/platform.o ./src/udp_perf_server.o   -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-llwip4,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-lgcc,-lc,-lstdc++,--end-group
+'Finished building target: camera.elf'
+' '
+'Invoking: ARM v8 Print Size'
+aarch64-none-elf-size camera.elf  |tee "camera.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 267784	   8336	373371424	373647544	164568b8	camera.elf
+'Finished building: camera.elf.size'
+' '
+
+19:21:43 Build Finished (took 5s.321ms)
+

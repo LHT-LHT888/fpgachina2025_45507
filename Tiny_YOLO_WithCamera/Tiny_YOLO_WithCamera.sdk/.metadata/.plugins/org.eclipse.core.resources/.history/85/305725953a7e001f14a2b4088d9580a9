@@ -1,0 +1,132 @@
+/*
+ * Empty C++ Application
+ */
+
+#include <stdio.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "ov5640/ov5640_init.h"
+#include "emio_sccb_cfg/emio_sccb_cfg.h"
+#include "axi_vdma/axi_vdma.h"
+#include "xaxivdma.h"
+#include "uart/uart.h"
+#include "xil_cache.h"
+#include "udp_perf_server.h"
+#include "netif/xadapter.h"
+#include "sys_intr/sys_intr.h"
+#include "xscugic.h"
+
+extern XAxiVdma gAxiDmaInstance;
+extern struct netif *netif;
+static XScuGic Intc;
+
+#define PDU_HEADER_LENGTH 4
+
+static uint8_t gPduHeader[PDU_HEADER_LENGTH] = {0xFF, 0xFF, 0xFF, 0xFF};
+
+
+int main()
+{
+    init_platform();
+
+    u32 status;
+
+    status = UartInit();
+
+    if(status == 0)
+        xil_printf("uart start up!\r\n");
+    else
+        xil_printf("uart start failed!\r\n");
+    u16 cmos_h_pixel = 416;   //ov5640 DVP 閿熸枻鎷烽敓鍓款啙鏂ゆ嫹閿熸枻鎷锋皭閿熸枻鎷烽敓锟�
+    u16 cmos_v_pixel = 416;   //ov5640 DVP 閿熸枻鎷烽敓鏂ゆ嫹閿熻鎲嬫嫹閿熸枻鎷锋皭閿熸枻鎷烽敓锟�
+    u16 total_h_pixel = 2844;  //ov5640 姘村钩閿熸枻鎷烽敓鏂ゆ嫹閿熸埅杈炬嫹灏�
+    u16 total_v_pixel = 1968;  //ov5640 閿熸枻鎷风洿閿熸枻鎷烽敓鏂ゆ嫹閿熸埅杈炬嫹灏�
+
+    emio_init();                         //閿熸枻鎷峰閿熸枻鎷稥MIO
+    status = ov5640_init( cmos_h_pixel,  //閿熸枻鎷峰閿熸枻鎷穙v5640
+                          cmos_v_pixel,
+                         total_h_pixel,
+                         total_v_pixel);
+
+    if(status == 0)
+        xil_printf("OV5640 detected successful!\r\n");
+    else
+        xil_printf("OV5640 detected failed!\r\n");
+
+    VdmaConfig_S vdmaConfig;
+    vdmaConfig.hsize = cmos_h_pixel;
+    vdmaConfig.vsize = cmos_v_pixel;
+    char* addr = (char*)malloc(cmos_h_pixel * cmos_v_pixel * 4 * 3);
+    vdmaConfig.buffer_address = (unsigned int)addr;
+    AxiVdmaStart(vdmaConfig);
+
+    u32 writeIndex = 0U;
+    u32 writeIndexLast = 0U;
+    u32 readIndex = 0U;
+    u8 result[416][416][4];
+    u8 busy;
+    u32 resultAddr;
+    Xil_DCacheDisable();
+    u32 sendCount;
+
+    Init_Intr_System(&Intc);
+    Setup_Intr_Exception(&Intc);
+
+    lwip_udp_init();
+    while (1)
+    {
+    	xemacif_input(netif);
+    	while((writeIndex = XAxiVdma_CurrFrameStore(&gAxiDmaInstance, XAXIVDMA_WRITE)) == writeIndexLast);
+//    	busy = XAxiVdma_IsBusy(&gAxiDmaInstance, XAXIVDMA_WRITE);
+    	writeIndex = XAxiVdma_CurrFrameStore(&gAxiDmaInstance, XAXIVDMA_WRITE);
+    	XAxiVdma_StartParking(&gAxiDmaInstance, writeIndex, XAXIVDMA_WRITE);
+
+    	if (writeIndex > 0U)
+    	{
+    		readIndex = writeIndex - 1U;
+    	}
+    	else
+    	{
+    		readIndex = XPAR_AXI_VDMA_0_NUM_FSTORES - 1U;
+    	}
+
+    	resultAddr = vdmaConfig.buffer_address + vdmaConfig.hsize * vdmaConfig.vsize * 4U * readIndex;
+
+    	//test code
+    	memcpy((void*)result, (void*)resultAddr, sizeof(result));
+
+    	XAxiVdma_StopParking(&gAxiDmaInstance, XAXIVDMA_WRITE);
+    	if (writeIndex != writeIndexLast)
+    	{
+    		xil_printf("VDMA write channel %d\r\n", writeIndex);
+    	}
+    	writeIndexLast = writeIndex;
+    	sendCount = 0U;
+
+        // Send data to PC by UDP
+        // subcontract to max 1024 bytes
+        uint8_t* data = (uint8_t*)result;
+        uint32_t dataLen = sizeof(result);
+        (void)udp_tx_data(gPduHeader, PDU_HEADER_LENGTH);
+        while (dataLen > 0)
+        {
+        	xemacif_input(netif);
+            
+            if (dataLen > 1024)
+            {
+                (void)udp_tx_data(data, 1024);
+                data += 1024;
+                dataLen -= 1024;
+            }
+            else
+            {
+                (void)udp_tx_data(data, dataLen);
+                dataLen = 0;
+            }
+        }
+    	sleep(1);
+    }
+
+    cleanup_platform();
+    return 0;
+}

@@ -1,0 +1,1997 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Thu Nov  6 15:54:27 2025
+| Host         : LAPTOP-R4ES66CQ running 64-bit major release  (build 9200)
+| Command      : report_drc -file design_1_wrapper_drc_opted.rpt -pb design_1_wrapper_drc_opted.pb -rpx design_1_wrapper_drc_opted.rpx
+| Design       : design_1_wrapper
+| Device       : xczu4ev-sfvc784-1-i
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 390
++-----------+----------+--------------------------------------+------------+
+| Rule      | Severity | Description                          | Violations |
++-----------+----------+--------------------------------------+------------+
+| DPIP-2    | Warning  | Input pipelining                     | 300        |
+| DPOP-3    | Warning  | PREG Output pipelining               | 9          |
+| DPOP-4    | Warning  | MREG Output pipelining               | 76         |
+| PLCK-58   | Warning  | Clock Placer Checks                  | 1          |
+| REQP-1934 | Advisory | RAMB18E2_nochange_collision_advisory | 2          |
+| REQP-1935 | Advisory | RAMB36E2_nochange_collision_advisory | 2          |
++-----------+----------+--------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-2#1 Warning
+Input pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p input design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#2 Warning
+Input pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p input design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#3 Warning
+Input pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/mul_ln1354_1_reg_1310_reg input design_1_i/yolo_acc_top_0/inst/mul_ln1354_1_reg_1310_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#4 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#5 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#6 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#7 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#8 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#9 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#10 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#11 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#12 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#13 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#14 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#15 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#16 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#17 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#18 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#19 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#20 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#21 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#22 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#23 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#24 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#25 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#26 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#27 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#28 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#29 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#30 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#31 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#32 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#33 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#34 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#35 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#36 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#37 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#38 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#39 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#40 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#41 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#42 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#43 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#44 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#45 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#46 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#47 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#48 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#49 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#50 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#51 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#52 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#53 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#54 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#55 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#56 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#57 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#58 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#59 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#60 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#61 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#62 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#63 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#64 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#65 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#66 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#67 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#68 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#69 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#70 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#71 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#72 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#73 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#74 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#75 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#76 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#77 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#78 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#79 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#80 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#81 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#82 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#83 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#84 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#85 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#86 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#87 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#88 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#89 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#90 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#91 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#92 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#93 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#94 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#95 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#96 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#97 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#98 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#99 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#100 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#101 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#102 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#103 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#104 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#105 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#106 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#107 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#108 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#109 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#110 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#111 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#112 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#113 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#114 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#115 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#116 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#117 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#118 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#119 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#120 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#121 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#122 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#123 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#124 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#125 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#126 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#127 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#128 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#129 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#130 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#131 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#132 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#133 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#134 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#135 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#136 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#137 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#138 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#139 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#140 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#141 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#142 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#143 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#144 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#145 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#146 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#147 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#148 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#149 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#150 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#151 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#152 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#153 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#154 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#155 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#156 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#157 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#158 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#159 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#160 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#161 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#162 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#163 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#164 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#165 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#166 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#167 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#168 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#169 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#170 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#171 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#172 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#173 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#174 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#175 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#176 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#177 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#178 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#179 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#180 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#181 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#182 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#183 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#184 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#185 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#186 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#187 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#188 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#189 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#190 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#191 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#192 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#193 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#194 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#195 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#196 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#197 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#198 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#199 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#200 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#201 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#202 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#203 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#204 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#205 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#206 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#207 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#208 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#209 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#210 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#211 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#212 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#213 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#214 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#215 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#216 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#217 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#218 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#219 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#220 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#221 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#222 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#223 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#224 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#225 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#226 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#227 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#228 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#229 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#230 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#231 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#232 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#233 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#234 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#235 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#236 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#237 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#238 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#239 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#240 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#241 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#242 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#243 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#244 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#245 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#246 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#247 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#248 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#249 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#250 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#251 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#252 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#253 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#254 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#255 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#256 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#257 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#258 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#259 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#260 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#261 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#262 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#263 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#264 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#265 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#266 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#267 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#268 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#269 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#270 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#271 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#272 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#273 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#274 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#275 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#276 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#277 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#278 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#279 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#280 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#281 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#282 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#283 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U31/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#284 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#285 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U34/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#286 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#287 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U36/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#288 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#289 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/m/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#290 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#291 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p input design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/yolo_conv_top_maccud_U39/yolo_conv_top_maccud_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#292 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/mul_ln1598_1_reg_28483_reg input design_1_i/yolo_conv_top_0/inst/mul_ln1598_1_reg_28483_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#293 Warning
+Input pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/mul_ln94_reg_28927_reg input design_1_i/yolo_conv_top_0/inst/mul_ln94_reg_28927_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#294 Warning
+Input pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound145_reg_2340_reg input design_1_i/yolo_max_pool_top_0/inst/bound145_reg_2340_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#295 Warning
+Input pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p input design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#296 Warning
+Input pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p input design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#297 Warning
+Input pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p input design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#298 Warning
+Input pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p input design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#299 Warning
+Input pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p input design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-2#300 Warning
+Input pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p input design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-3#1 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p output design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#2 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p output design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#3 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/mul_ln94_reg_28927_reg output design_1_i/yolo_conv_top_0/inst/mul_ln94_reg_28927_reg/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#4 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2 output design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2/PATTERNDETECT is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#5 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2 output design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#6 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p output design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#7 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p output design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#8 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2__0 output design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-3#9 Warning
+PREG Output pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p output design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-4#1 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p multiplier stage design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_394/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#2 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p multiplier stage design_1_i/yolo_acc_top_0/inst/grp_post_process_unit_fu_402/yolo_acc_top_mul_bkb_U1/yolo_acc_top_mul_bkb_DSP48_0_U/p/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#3 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_acc_top_0/inst/mul_ln1354_1_reg_1310_reg multiplier stage design_1_i/yolo_acc_top_0/inst/mul_ln1354_1_reg_1310_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#4 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#5 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#6 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#7 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15040/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#8 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#9 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#10 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#11 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15062/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#12 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#13 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#14 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#15 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15084/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#16 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#17 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#18 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#19 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15106/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#20 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#21 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#22 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#23 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15128/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#24 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#25 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#26 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#27 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15150/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#28 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#29 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#30 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#31 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15172/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#32 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#33 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#34 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#35 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15194/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#36 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#37 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#38 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#39 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15216/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#40 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#41 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#42 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#43 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15238/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#44 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#45 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#46 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#47 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15260/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#48 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#49 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#50 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#51 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15282/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#52 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#53 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#54 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#55 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15304/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#56 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#57 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#58 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#59 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15326/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#60 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#61 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#62 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#63 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15348/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#64 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_1_reg_301_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#65 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_3_reg_306_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#66 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_5_reg_311_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#67 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg multiplier stage design_1_i/yolo_conv_top_0/inst/grp_window_macc_fu_15370/add_ln703_reg_296_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#68 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_conv_top_0/inst/mul_ln1598_1_reg_28483_reg multiplier stage design_1_i/yolo_conv_top_0/inst/mul_ln1598_1_reg_28483_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#69 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound145_reg_2340_reg multiplier stage design_1_i/yolo_max_pool_top_0/inst/bound145_reg_2340_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#70 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2 multiplier stage design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2/PATTERNDETECT is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#71 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2 multiplier stage design_1_i/yolo_max_pool_top_0/inst/bound4_fu_1014_p2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#72 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p multiplier stage design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mfYi_U1/yolo_upsamp_top_mfYi_DSP48_0_U/p/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#73 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p multiplier stage design_1_i/yolo_upsamp_top_0/inst/yolo_upsamp_top_mg8j_U2/yolo_upsamp_top_mg8j_DSP48_1_U/p/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#74 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/bound4_reg_802_reg multiplier stage design_1_i/yolo_yolo_top_0/inst/bound4_reg_802_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#75 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2__0 multiplier stage design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-4#76 Warning
+MREG Output pipelining  
+DSP design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p multiplier stage design_1_i/yolo_yolo_top_0/inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+PLCK-58#1 Warning
+Clock Placer Checks  
+Sub-optimal placement for a global clock-capable IO pin and BUFG pair.
+Resolution: A dedicated routing path between the two can be used if: (a) The global clock-capable IO (GCIO) is placed on a GCIO capable site (b) The BUFG is placed in the same bank of the device as the GCIO pin. Both the above conditions must be met at the same time, else it may lead to longer and less predictable clock insertion delays.
+ This is normally an ERROR but the CLOCK_DEDICATED_ROUTE constraint is set to FALSE allowing your design to continue. The use of this override is highly discouraged as it may lead to very poor timing results. It is recommended that this error condition be corrected in the design.
+
+	cam_pclk_IBUF_inst/IBUFCTRL_INST (in cam_pclk_IBUF_inst macro) (IBUFCTRL.O) is locked to C13
+	cam_pclk_IBUF_BUFG_inst (BUFGCE.I) cannot be placed
+
+Related violations: <none>
+
+REQP-1934#1 Advisory
+RAMB18E2_nochange_collision_advisory  
+Synchronous clocking is detected for BRAM (design_1_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1) in SDP mode with NO_CHANGE write-mode. This is the preferred mode for best power characteristics. However, NO_CHANGE may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+REQP-1934#2 Advisory
+RAMB18E2_nochange_collision_advisory  
+Synchronous clocking is detected for BRAM (design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1) in SDP mode with NO_CHANGE write-mode. This is the preferred mode for best power characteristics. However, NO_CHANGE may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+REQP-1935#1 Advisory
+RAMB36E2_nochange_collision_advisory  
+Synchronous clocking is detected for BRAM (design_1_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0) in SDP mode with NO_CHANGE write-mode. This is the preferred mode for best power characteristics. However, NO_CHANGE may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+REQP-1935#2 Advisory
+RAMB36E2_nochange_collision_advisory  
+Synchronous clocking is detected for BRAM (design_1_i/axi_vdma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0) in SDP mode with NO_CHANGE write-mode. This is the preferred mode for best power characteristics. However, NO_CHANGE may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+

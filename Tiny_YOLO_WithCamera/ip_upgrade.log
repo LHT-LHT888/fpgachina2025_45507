@@ -1,0 +1,16 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Fri Oct 18 18:54:07 2024
+| Host         : DESKTOP-5REVRDO running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xczu4ev-sfvc784-1-i
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_yolo_conv_top_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_yolo_conv_top_0_0 (xilinx.com:hls:yolo_conv_top:1.0) from (Rev. 2113554609) to (Rev. 2113783706)
+

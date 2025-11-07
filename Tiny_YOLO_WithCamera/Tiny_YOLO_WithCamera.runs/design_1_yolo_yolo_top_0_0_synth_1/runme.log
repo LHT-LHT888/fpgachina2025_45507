@@ -1,0 +1,966 @@
+
+*** Running vivado
+    with args -log design_1_yolo_yolo_top_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_yolo_yolo_top_0_0.tcl
+
+
+****** Vivado v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source design_1_yolo_yolo_top_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.ip_user_files'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Xilinx/Vivado/2019.1/data/ip'.
+update_ip_catalog: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 324.602 ; gain = 29.965
+Command: synth_design -top design_1_yolo_yolo_top_0_0 -part xczu4ev-sfvc784-1-i -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu4ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu4ev'
+INFO: [Device 21-403] Loading part xczu4ev-sfvc784-1-i
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 18240 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1293.180 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_yolo_yolo_top_0_0' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ip/design_1_yolo_yolo_top_0_0/synth/design_1_yolo_yolo_top_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:12]
+	Parameter ap_ST_fsm_state1 bound to: 6'b000001 
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 6'b000010 
+	Parameter ap_ST_fsm_pp0_stage1 bound to: 6'b000100 
+	Parameter ap_ST_fsm_pp0_stage2 bound to: 6'b001000 
+	Parameter ap_ST_fsm_pp0_stage3 bound to: 6'b010000 
+	Parameter ap_ST_fsm_state33 bound to: 6'b100000 
+	Parameter C_S_AXI_CTRL_BUS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_CTRL_BUS_ADDR_WIDTH bound to: 6 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_CTRL_BUS_WSTRB_WIDTH bound to: 4 - type: integer 
+	Parameter C_S_AXI_WSTRB_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* fsm_encoding = "none" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:109]
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_CTRL_BUS_s_axi' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_CTRL_BUS_s_axi.v:6]
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 6 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_AP_CTRL bound to: 6'b000000 
+	Parameter ADDR_GIE bound to: 6'b000100 
+	Parameter ADDR_IER bound to: 6'b001000 
+	Parameter ADDR_ISR bound to: 6'b001100 
+	Parameter ADDR_ACTIVATE_EN_V_DATA_0 bound to: 6'b010000 
+	Parameter ADDR_ACTIVATE_EN_V_CTRL bound to: 6'b010100 
+	Parameter ADDR_INPUT_H_V_DATA_0 bound to: 6'b011000 
+	Parameter ADDR_INPUT_H_V_CTRL bound to: 6'b011100 
+	Parameter ADDR_INPUT_W_V_DATA_0 bound to: 6'b100000 
+	Parameter ADDR_INPUT_W_V_CTRL bound to: 6'b100100 
+	Parameter WRIDLE bound to: 2'b00 
+	Parameter WRDATA bound to: 2'b01 
+	Parameter WRRESP bound to: 2'b10 
+	Parameter WRRESET bound to: 2'b11 
+	Parameter RDIDLE bound to: 2'b00 
+	Parameter RDDATA bound to: 2'b01 
+	Parameter RDRESET bound to: 2'b10 
+	Parameter ADDR_BITS bound to: 6 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_CTRL_BUS_s_axi.v:207]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_CTRL_BUS_s_axi' (1#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_CTRL_BUS_s_axi.v:6]
+INFO: [Synth 8-6157] synthesizing module 'logistic_activate' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:10]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 1'b1 
+INFO: [Synth 8-5534] Detected attribute (* fsm_encoding = "none" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:38]
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:10]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 1'b1 
+INFO: [Synth 8-5534] Detected attribute (* fsm_encoding = "none" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:38]
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_f_x_lsbkb' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:39]
+	Parameter DataWidth bound to: 11 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_f_x_lsbkb_rom' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:6]
+	Parameter DWIDTH bound to: 11 - type: integer 
+	Parameter AWIDTH bound to: 5 - type: integer 
+	Parameter MEM_SIZE bound to: 32 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "distributed" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:18]
+INFO: [Synth 8-3876] $readmem data file './exp_16_8_s_f_x_lsbkb_rom.dat' is read successfully [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_f_x_lsbkb_rom' (2#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_f_x_lsbkb' (3#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_f_x_lsbkb.v:39]
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_exp_x_cud' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:39]
+	Parameter DataWidth bound to: 25 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_exp_x_cud_rom' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:6]
+	Parameter DWIDTH bound to: 25 - type: integer 
+	Parameter AWIDTH bound to: 5 - type: integer 
+	Parameter MEM_SIZE bound to: 32 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "distributed" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:18]
+INFO: [Synth 8-3876] $readmem data file './exp_16_8_s_exp_x_cud_rom.dat' is read successfully [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_exp_x_cud_rom' (4#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_exp_x_cud' (5#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_cud.v:39]
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_exp_x_dEe' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:39]
+	Parameter DataWidth bound to: 25 - type: integer 
+	Parameter AddressRange bound to: 32 - type: integer 
+	Parameter AddressWidth bound to: 5 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'exp_16_8_s_exp_x_dEe_rom' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:6]
+	Parameter DWIDTH bound to: 25 - type: integer 
+	Parameter AWIDTH bound to: 5 - type: integer 
+	Parameter MEM_SIZE bound to: 32 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "distributed" *) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:18]
+INFO: [Synth 8-3876] $readmem data file './exp_16_8_s_exp_x_dEe_rom.dat' is read successfully [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:21]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_exp_x_dEe_rom' (6#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s_exp_x_dEe' (7#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s_exp_x_dEe.v:39]
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_muleOg' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_muleOg.v:13]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 1 - type: integer 
+	Parameter din0_WIDTH bound to: 18 - type: integer 
+	Parameter din1_WIDTH bound to: 25 - type: integer 
+	Parameter dout_WIDTH bound to: 43 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_muleOg_DSP48_0' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_muleOg.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_muleOg_DSP48_0' (8#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_muleOg.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_muleOg' (9#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_muleOg.v:13]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:355]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:421]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:445]
+INFO: [Synth 8-6155] done synthesizing module 'exp_16_8_s' (10#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_sdifYi' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:152]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 22 - type: integer 
+	Parameter din0_WIDTH bound to: 18 - type: integer 
+	Parameter din1_WIDTH bound to: 17 - type: integer 
+	Parameter dout_WIDTH bound to: 18 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_sdifYi_div' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:73]
+	Parameter in0_WIDTH bound to: 18 - type: integer 
+	Parameter in1_WIDTH bound to: 17 - type: integer 
+	Parameter out_WIDTH bound to: 18 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'yolo_yolo_top_sdifYi_div_u' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:7]
+	Parameter in0_WIDTH bound to: 18 - type: integer 
+	Parameter in1_WIDTH bound to: 17 - type: integer 
+	Parameter out_WIDTH bound to: 18 - type: integer 
+	Parameter cal_WIDTH bound to: 18 - type: integer 
+WARNING: [Synth 8-6014] Unused sequential element loop[17].divisor_tmp_reg[18] was removed.  [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:56]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_sdifYi_div_u' (11#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_sdifYi_div' (12#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:73]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top_sdifYi' (13#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:152]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:997]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:999]
+INFO: [Synth 8-6155] done synthesizing module 'logistic_activate' (14#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:10]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2686]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2688]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2690]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2692]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2694]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2696]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2698]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:2700]
+INFO: [Synth 8-6155] done synthesizing module 'yolo_yolo_top' (15#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_yolo_yolo_top_0_0' (16#1) [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ip/design_1_yolo_yolo_top_0_0/synth/design_1_yolo_yolo_top_0_0.v:58]
+WARNING: [Synth 8-3331] design yolo_yolo_top_sdifYi_div_u has unconnected port reset
+WARNING: [Synth 8-3331] design exp_16_8_s_exp_x_dEe has unconnected port reset
+WARNING: [Synth 8-3331] design exp_16_8_s_exp_x_cud has unconnected port reset
+WARNING: [Synth 8-3331] design exp_16_8_s_f_x_lsbkb has unconnected port reset
+WARNING: [Synth 8-3331] design yolo_yolo_top has unconnected port inStream_TLAST[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1335.691 ; gain = 42.512
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1352.172 ; gain = 58.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1352.172 ; gain = 58.992
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ip/design_1_yolo_yolo_top_0_0/constraints/yolo_yolo_top_ooc.xdc] for cell 'inst'
+create_clock: Time (s): cpu = 00:00:11 ; elapsed = 00:00:10 . Memory (MB): peak = 1488.199 ; gain = 5.012
+Finished Parsing XDC File [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ip/design_1_yolo_yolo_top_0_0/constraints/yolo_yolo_top_ooc.xdc] for cell 'inst'
+Parsing XDC File [E:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.runs/design_1_yolo_yolo_top_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.runs/design_1_yolo_yolo_top_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1488.199 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.210 . Memory (MB): peak = 1488.203 ; gain = 0.004
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1488.203 ; gain = 195.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu4ev-sfvc784-1-i
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1488.203 ; gain = 195.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for inst. (constraint file  E:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.runs/design_1_yolo_yolo_top_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1488.203 ; gain = 195.023
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'wstate_reg' in module 'yolo_yolo_top_CTRL_BUS_s_axi'
+INFO: [Synth 8-802] inferred FSM for state register 'rstate_reg' in module 'yolo_yolo_top_CTRL_BUS_s_axi'
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "ram". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "ram". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "ram". This will be implemented in logic
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/exp_16_8_s.v:439]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[16].remd_tmp_reg[17]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[15].remd_tmp_reg[16]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[14].remd_tmp_reg[15]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[13].remd_tmp_reg[14]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[12].remd_tmp_reg[13]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[11].remd_tmp_reg[12]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[10].remd_tmp_reg[11]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[9].remd_tmp_reg[10]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[8].remd_tmp_reg[9]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[7].remd_tmp_reg[8]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[6].remd_tmp_reg[7]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[5].remd_tmp_reg[6]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[4].remd_tmp_reg[5]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[3].remd_tmp_reg[4]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[2].remd_tmp_reg[3]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[1].remd_tmp_reg[2]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+WARNING: [Synth 8-3936] Found unconnected internal register 'loop[0].remd_tmp_reg[1]' and it is trimmed from '18' to '17' bits. [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/yolo_yolo_top_sdifYi.v:55]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             0001 |                               11
+*
+                  WRIDLE |                             0010 |                               00
+                  WRDATA |                             0100 |                               01
+                  WRRESP |                             1000 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'wstate_reg' using encoding 'one-hot' in module 'yolo_yolo_top_CTRL_BUS_s_axi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               10
+*
+                  RDIDLE |                              010 |                               00
+                  RDDATA |                              100 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rstate_reg' using encoding 'one-hot' in module 'yolo_yolo_top_CTRL_BUS_s_axi'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:46 ; elapsed = 00:00:48 . Memory (MB): peak = 1488.203 ; gain = 195.023
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     25 Bit       Adders := 1     
+	   2 Input     25 Bit       Adders := 1     
+	   3 Input     19 Bit       Adders := 18    
+	   2 Input     18 Bit       Adders := 3     
+	   2 Input     17 Bit       Adders := 2     
+	   2 Input     13 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 2     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 17    
++---Registers : 
+	               64 Bit    Registers := 4     
+	               32 Bit    Registers := 3     
+	               29 Bit    Registers := 1     
+	               26 Bit    Registers := 2     
+	               25 Bit    Registers := 2     
+	               18 Bit    Registers := 24    
+	               17 Bit    Registers := 36    
+	               16 Bit    Registers := 62    
+	               13 Bit    Registers := 2     
+	               11 Bit    Registers := 1     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 22    
+	                6 Bit    Registers := 15    
+	                5 Bit    Registers := 17    
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 46    
+	                1 Bit    Registers := 149   
++---Muxes : 
+	   2 Input     64 Bit        Muxes := 2     
+	   2 Input     42 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 1     
+	   8 Input     32 Bit        Muxes := 1     
+	   2 Input     22 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 4     
+	   2 Input     17 Bit        Muxes := 18    
+	   2 Input     16 Bit        Muxes := 12    
+	   2 Input     13 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 4     
+	   3 Input      6 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 3     
+	   2 Input      5 Bit        Muxes := 8     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 5     
+	   3 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   8 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 22    
+	   4 Input      2 Bit        Muxes := 7     
+	   3 Input      2 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 30    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module yolo_yolo_top_CTRL_BUS_s_axi 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               32 Bit    Registers := 2     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   8 Input     32 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 2     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   3 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   8 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module exp_16_8_s_f_x_lsbkb_rom 
+Detailed RTL Component Info : 
++---Registers : 
+	               11 Bit    Registers := 1     
+Module exp_16_8_s_exp_x_cud_rom 
+Detailed RTL Component Info : 
++---Registers : 
+	               25 Bit    Registers := 1     
+Module exp_16_8_s_exp_x_dEe_rom 
+Detailed RTL Component Info : 
++---Registers : 
+	               25 Bit    Registers := 1     
+Module yolo_yolo_top_muleOg_DSP48_0 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     42 Bit        Muxes := 1     
+Module exp_16_8_s 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     25 Bit       Adders := 1     
+	   2 Input     25 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 9     
++---Registers : 
+	               26 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 7     
++---Muxes : 
+	   2 Input     22 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module yolo_yolo_top_sdifYi_div_u 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     19 Bit       Adders := 18    
++---Registers : 
+	               18 Bit    Registers := 21    
+	               17 Bit    Registers := 35    
+	                2 Bit    Registers := 19    
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+	   2 Input     17 Bit        Muxes := 17    
+Module yolo_yolo_top_sdifYi_div 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 3     
+	   2 Input     17 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               18 Bit    Registers := 3     
+	               17 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 3     
+	   2 Input     17 Bit        Muxes := 1     
+Module logistic_activate 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     17 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 3     
++---Registers : 
+	               16 Bit    Registers := 27    
+	                1 Bit    Registers := 52    
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 1     
+Module yolo_yolo_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 2     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               64 Bit    Registers := 4     
+	               32 Bit    Registers := 1     
+	               29 Bit    Registers := 1     
+	               16 Bit    Registers := 35    
+	               13 Bit    Registers := 2     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 22    
+	                6 Bit    Registers := 14    
+	                5 Bit    Registers := 15    
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 25    
+	                1 Bit    Registers := 82    
++---Muxes : 
+	   2 Input     64 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 7     
+	   2 Input     13 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 4     
+	   3 Input      6 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 3     
+	   2 Input      5 Bit        Muxes := 6     
+	   2 Input      4 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 22    
+	   4 Input      2 Bit        Muxes := 7     
+	   3 Input      2 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 27    
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 728 (col length:96)
+BRAMs: 256 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-4471] merging register 'ap_CS_fsm_reg[0:0]' into 'grp_exp_16_8_s_fu_59/ap_CS_fsm_reg[0:0]' [e:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.srcs/sources_1/bd/design_1/ipshared/4bd0/hdl/verilog/logistic_activate.v:274]
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "p_0_out". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "p_0_out". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "p_0_out". This will be implemented in logic
+DSP Report: Generating DSP grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p, operation Mode is: C+A2*B.
+DSP Report: register grp_exp_16_8_s_fu_59/exp_x_msb_2_m_1_tabl_U/exp_16_8_s_exp_x_cud_rom_U/q0_reg is absorbed into DSP grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p.
+DSP Report: operator grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p is absorbed into DSP grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p.
+DSP Report: operator grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p is absorbed into DSP grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p.
+DSP Report: Generating DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2, operation Mode is: A2*B2.
+DSP Report: register grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: register grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: operator grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: operator grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: Generating DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register grp_exp_16_8_s_fu_59/exp_x_msb_1_table_V_U/exp_16_8_s_exp_x_dEe_rom_U/q0_reg is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: register grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: operator grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: operator grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2 is absorbed into DSP grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2.
+DSP Report: Generating DSP bound4_reg_802_reg, operation Mode is: (A*B)'.
+DSP Report: register bound4_reg_802_reg is absorbed into DSP bound4_reg_802_reg.
+DSP Report: operator bound4_fu_382_p2 is absorbed into DSP bound4_reg_802_reg.
+WARNING: [Synth 8-3331] design yolo_yolo_top has unconnected port inStream_TLAST[0]
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[0]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[1]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[2]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[3]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[4]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[5]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[6]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[7]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[8]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[9]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[10]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[11]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[12]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[13]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[14]' (FDRE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter1_agg_result_V_2_reg_46_reg[15] )
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[7]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[8]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[9]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[10]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[11]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[12]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[13]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[14]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[8]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/f_x_lsb_table_V_U/exp_16_8_s_f_x_lsbkb_rom_U/q0_reg[8] )
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[7]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[8]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[9]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[10]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[11]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[12]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[13]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[14]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[7]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[8]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[9]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[10]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[11]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[12]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[13]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[14]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[7]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[8]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[9]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[10]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[11]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[12]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[13]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[14]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[15] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/dividend0_reg[17] )
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[3]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[4]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[5]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[6]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[7]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[8]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[9]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[10]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[11]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[12]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[13]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[14]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter6_agg_result_V_2_reg_46_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/remd_tmp_reg[0][16] )
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[0]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[1]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[1]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[2]' (FDE) to 'inst/grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter7_agg_result_V_2_reg_46_reg[3]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bound_reg_797_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bound_reg_797_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bound_reg_797_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bound_reg_797_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bvh_d_index_reg_842_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\bvh_d_index_reg_842_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/\grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/ap_CS_fsm_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter2_agg_result_V_2_reg_46_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][15] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/dividend_tmp_reg[0][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter3_agg_result_V_2_reg_46_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][16] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[0].dividend_tmp_reg[1][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter4_agg_result_V_2_reg_46_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[1].dividend_tmp_reg[2][17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/ap_phi_reg_pp0_iter5_agg_result_V_2_reg_46_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/\grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/yolo_yolo_top_sdifYi_div_u_0/loop[2].dividend_tmp_reg[3][3] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3332] Sequential element (yolo_yolo_top_CTRL_BUS_s_axi_U/FSM_onehot_wstate_reg[0]) is unused and will be removed from module yolo_yolo_top.
+WARNING: [Synth 8-3332] Sequential element (yolo_yolo_top_CTRL_BUS_s_axi_U/FSM_onehot_rstate_reg[0]) is unused and will be removed from module yolo_yolo_top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:17 ; elapsed = 00:01:20 . Memory (MB): peak = 1488.203 ; gain = 195.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++-------------------------+------------+---------------+----------------+
+|Module Name              | RTL Object | Depth x Width | Implemented As | 
++-------------------------+------------+---------------+----------------+
+|exp_16_8_s_f_x_lsbkb_rom | p_0_out    | 32x11         | LUT            | 
+|exp_16_8_s_exp_x_cud_rom | p_0_out    | 32x25         | LUT            | 
+|exp_16_8_s_exp_x_dEe_rom | p_0_out    | 32x25         | LUT            | 
+|logistic_activate        | p_0_out    | 32x25         | LUT            | 
+|logistic_activate        | p_0_out    | 32x11         | LUT            | 
+|logistic_activate        | p_0_out    | 32x25         | LUT            | 
++-------------------------+------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping  Report (see note below)
++------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name       | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|logistic_activate | C+A2*B           | 25     | 17     | 42     | -      | 43     | 1    | 0    | 0    | -    | -     | 0    | 0    | 
+|logistic_activate | A2*B2            | 26     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|logistic_activate | (PCIN>>17)+A2*B2 | 26     | 9      | -      | -      | 33     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|yolo_yolo_top     | (A*B)'           | 8      | 5      | -      | -      | 13     | 0    | 0    | -    | -    | -     | 1    | 0    | 
++------------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:51 ; elapsed = 00:01:58 . Memory (MB): peak = 2048.305 ; gain = 755.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:53 ; elapsed = 00:02:01 . Memory (MB): peak = 2066.086 ; gain = 772.906
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:57 ; elapsed = 00:02:05 . Memory (MB): peak = 2076.262 ; gain = 783.082
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:05 ; elapsed = 00:02:13 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:05 ; elapsed = 00:02:13 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:06 ; elapsed = 00:02:14 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:06 ; elapsed = 00:02:14 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:06 ; elapsed = 00:02:14 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:06 ; elapsed = 00:02:14 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++--------------+----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name   | RTL Name                                                                                     | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++--------------+----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[17] | 19     | 1     | NO           | NO                 | YES               | 0      | 1       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[16] | 18     | 1     | NO           | YES                | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[15] | 17     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[14] | 16     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[13] | 15     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[12] | 14     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[11] | 13     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[10] | 12     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[9]  | 11     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[8]  | 10     | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[7]  | 9      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[6]  | 8      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[5]  | 7      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[4]  | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[3]  | 5      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[2]  | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/yolo_yolo_top_sdifYi_U7/yolo_yolo_top_sdifYi_div_U/quot_reg[1]  | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/icmp_ln1498_reg_220_pp0_iter2_reg_reg[0]                        | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | grp_logistic_activate_fu_302/icmp_ln1498_reg_220_pp0_iter24_reg_reg[0]                       | 22     | 1     | NO           | NO                 | YES               | 0      | 1       | 
+|yolo_yolo_top | icmp_ln14_reg_812_pp0_iter6_reg_reg[0]                                                       | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | p_Result_s_reg_849_pp0_iter6_reg_reg[0]                                                      | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | p_Result_1_reg_907_pp0_iter6_reg_reg[0]                                                      | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | p_Result_2_reg_911_pp0_iter6_reg_reg[0]                                                      | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | p_Result_3_reg_915_pp0_iter6_reg_reg[0]                                                      | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | tmp_keep_V_reg_858_pp0_iter6_reg_reg[7]                                                      | 6      | 8     | NO           | NO                 | YES               | 8      | 0       | 
+|yolo_yolo_top | tmp_strb_V_reg_863_pp0_iter6_reg_reg[7]                                                      | 6      | 8     | NO           | NO                 | YES               | 8      | 0       | 
+|yolo_yolo_top | tmp_user_V_reg_868_pp0_iter6_reg_reg[1]                                                      | 6      | 2     | NO           | NO                 | YES               | 2      | 0       | 
+|yolo_yolo_top | tmp_last_V_reg_919_pp0_iter6_reg_reg[0]                                                      | 6      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|yolo_yolo_top | tmp_id_V_reg_873_pp0_iter6_reg_reg[4]                                                        | 6      | 5     | NO           | NO                 | YES               | 5      | 0       | 
+|yolo_yolo_top | tmp_dest_V_reg_878_pp0_iter6_reg_reg[5]                                                      | 6      | 6     | NO           | NO                 | YES               | 6      | 0       | 
++--------------+----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |    66|
+|2     |DSP_ALU         |     4|
+|3     |DSP_A_B_DATA    |     1|
+|4     |DSP_A_B_DATA_1  |     3|
+|5     |DSP_C_DATA      |     2|
+|6     |DSP_C_DATA_1    |     2|
+|7     |DSP_MULTIPLIER  |     4|
+|8     |DSP_M_DATA      |     4|
+|9     |DSP_OUTPUT      |     3|
+|10    |DSP_OUTPUT_1    |     1|
+|11    |DSP_PREADD      |     4|
+|12    |DSP_PREADD_DATA |     4|
+|13    |LUT1            |    70|
+|14    |LUT2            |   358|
+|15    |LUT3            |   558|
+|16    |LUT4            |    82|
+|17    |LUT5            |   195|
+|18    |LUT6            |   171|
+|19    |MUXF7           |     2|
+|20    |SRL16E          |    52|
+|21    |SRLC32E         |     2|
+|22    |FDRE            |  2026|
+|23    |FDSE            |     3|
++------+----------------+------+
+
+Report Instance Areas: 
++------+-----------------------------------------+--------------------------------------------------------------------------------------------------------------------+------+
+|      |Instance                                 |Module                                                                                                              |Cells |
++------+-----------------------------------------+--------------------------------------------------------------------------------------------------------------------+------+
+|1     |top                                      |                                                                                                                    |  3617|
+|2     |  inst                                   |yolo_yolo_top                                                                                                       |  3617|
+|3     |    bound4_reg_802_reg                   |bound4_reg_802_reg_funnel__1                                                                                        |     8|
+|4     |    grp_logistic_activate_fu_302         |logistic_activate                                                                                                   |  1734|
+|5     |      grp_exp_16_8_s_fu_59               |exp_16_8_s                                                                                                          |   249|
+|6     |        r_V_6_fu_503_p2                  |\grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2_funnel                                           |     8|
+|7     |        r_V_6_fu_503_p2__0               |\grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/r_V_6_fu_503_p2_funnel__1                                        |     8|
+|8     |        exp_x_msb_1_table_V_U            |exp_16_8_s_exp_x_dEe                                                                                                |    76|
+|9     |          exp_16_8_s_exp_x_dEe_rom_U     |exp_16_8_s_exp_x_dEe_rom                                                                                            |    76|
+|10    |        exp_x_msb_2_m_1_tabl_U           |exp_16_8_s_exp_x_cud                                                                                                |    44|
+|11    |          exp_16_8_s_exp_x_cud_rom_U     |exp_16_8_s_exp_x_cud_rom                                                                                            |    44|
+|12    |        f_x_lsb_table_V_U                |exp_16_8_s_f_x_lsbkb                                                                                                |    14|
+|13    |          exp_16_8_s_f_x_lsbkb_rom_U     |exp_16_8_s_f_x_lsbkb_rom                                                                                            |    14|
+|14    |        yolo_yolo_top_muleOg_U1          |yolo_yolo_top_muleOg                                                                                                |    52|
+|15    |          yolo_yolo_top_muleOg_DSP48_0_U |yolo_yolo_top_muleOg_DSP48_0                                                                                        |    52|
+|16    |            p                            |\grp_logistic_activate_fu_302/grp_exp_16_8_s_fu_59/yolo_yolo_top_muleOg_U1/yolo_yolo_top_muleOg_DSP48_0_U/p_funnel  |     8|
+|17    |      yolo_yolo_top_sdifYi_U7            |yolo_yolo_top_sdifYi                                                                                                |  1327|
+|18    |        yolo_yolo_top_sdifYi_div_U       |yolo_yolo_top_sdifYi_div                                                                                            |  1327|
+|19    |          yolo_yolo_top_sdifYi_div_u_0   |yolo_yolo_top_sdifYi_div_u                                                                                          |  1227|
+|20    |    yolo_yolo_top_CTRL_BUS_s_axi_U       |yolo_yolo_top_CTRL_BUS_s_axi                                                                                        |   206|
++------+-----------------------------------------+--------------------------------------------------------------------------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:06 ; elapsed = 00:02:15 . Memory (MB): peak = 2081.879 ; gain = 788.699
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 20 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:34 ; elapsed = 00:01:55 . Memory (MB): peak = 2081.879 ; gain = 652.668
+Synthesis Optimization Complete : Time (s): cpu = 00:02:07 ; elapsed = 00:02:15 . Memory (MB): peak = 2081.879 ; gain = 788.699
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 72 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2113.637 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD_DATA, DSP_PREADD): 4 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+273 Infos, 39 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:35 ; elapsed = 00:02:51 . Memory (MB): peak = 2113.637 ; gain = 1783.895
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2113.637 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'E:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.runs/design_1_yolo_yolo_top_0_0_synth_1/design_1_yolo_yolo_top_0_0.dcp' has been generated.
+WARNING: [Common 17-576] 'use_project_ipc' is deprecated. This option is deprecated and no longer used.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_yolo_yolo_top_0_0, cache-ID = 5a7674722b6db8ee
+INFO: [Coretcl 2-1174] Renamed 15 cell refs.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2113.637 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'E:/Xilinx_FPGA/Project/Tiny_YOLO/Tiny_YOLO.runs/design_1_yolo_yolo_top_0_0_synth_1/design_1_yolo_yolo_top_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_yolo_yolo_top_0_0_utilization_synth.rpt -pb design_1_yolo_yolo_top_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon May 13 21:46:09 2024...

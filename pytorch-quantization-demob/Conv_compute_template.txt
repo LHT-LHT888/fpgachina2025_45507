@@ -1,0 +1,67 @@
+module Conv_compute_LUT #(parameter dataWidth=8,kernel_size=5,weight_Num=0)(
+clk,
+rst_n,
+kernel_window_in,
+feature_out
+);
+    //扩展位宽防止溢出
+	localparam kernel_multiply_buffer_Width = 2*dataWidth + $clog2(kernel_size);
+	localparam feature_out_Width = 2*dataWidth + $clog2(kernel_size*kernel_size);
+
+	input clk;
+	input rst_n;
+	input [dataWidth*kernel_size*kernel_size-1:0]kernel_window_in;
+	output reg signed [feature_out_Width-1:0]feature_out;
+
+	wire [dataWidth-1:0] kernel_window [kernel_size-1:0][kernel_size-1:0]; //卷积窗口
+	reg [kernel_multiply_buffer_Width-1:0] kernel_multiply_buffer [kernel_size-1:0];  //卷积乘积一级缓存
+
+	//wire [dataWidth+$clog2(kernel_size*kernel_size)-1:0] feature_in_sum;
+
+	//将输出向量转换成卷积窗口
+	genvar i;
+	genvar j;
+	generate
+		for(j=0;j<=kernel_size-1;j=j+1)begin
+			for (i=0;i<=kernel_size-1;i=i+1)begin
+				assign kernel_window[i][j]= kernel_window_in[dataWidth*(i+j*kernel_size)+:dataWidth];
+		end
+		end
+	endgenerate
+
+	//输入之和
+	//UnsignedAdderTreePipelined #(.Data_Width(dataWidth),.Length(kernel_size*kernel_size),.DELAY_STAGES(DELAY_STAGES)) U_UnsignedAdderTreePipelined_0(
+	//.clk(clk),
+	//.rst_n(rst_n),
+	//.in_addends(kernel_window_in),
+	//.in_advance(1'b1),
+	//.out_sum(feature_in_sum)
+	//);
+
+    //相加并输出
+	generate
+		if (kernel_size==3)
+			always@(posedge clk or negedge rst_n)
+				if (!rst_n)
+					feature_out <= 1'b0;
+				else
+					feature_out <= kernel_multiply_buffer[0] + kernel_multiply_buffer[1] + kernel_multiply_buffer[2];
+		else if (kernel_size==5)
+			always@(posedge clk or negedge rst_n)
+				if (!rst_n)
+					feature_out <= 1'b0;
+				else
+					feature_out <= kernel_multiply_buffer[0] + kernel_multiply_buffer[1] + kernel_multiply_buffer[2] + kernel_multiply_buffer[3] + kernel_multiply_buffer[4];
+		else if (kernel_size==7)
+			always@(posedge clk or negedge rst_n)
+				if (!rst_n)
+					feature_out <= 1'b0;
+				else
+					feature_out <= kernel_multiply_buffer[0] + kernel_multiply_buffer[1] + kernel_multiply_buffer[2] + kernel_multiply_buffer[3] + kernel_multiply_buffer[4] + kernel_multiply_buffer[5] + kernel_multiply_buffer[6];
+	endgenerate
+
+	generate
+	    //insert posotion
+	endgenerate
+
+endmodule

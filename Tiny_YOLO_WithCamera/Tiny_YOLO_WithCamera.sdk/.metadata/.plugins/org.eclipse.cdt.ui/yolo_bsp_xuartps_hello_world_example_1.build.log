@@ -1,0 +1,21 @@
+19:22:43 **** Build of configuration Debug for project yolo_bsp_xuartps_hello_world_example_1 ****
+make all 
+'Building file: ../src/xuartps_hello_world_example.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xuartps_hello_world_example.o" -I../../yolo_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/xuartps_hello_world_example.d" -MT"src/xuartps_hello_world_example.o" -o "src/xuartps_hello_world_example.o" "../src/xuartps_hello_world_example.c"
+'Finished building: ../src/xuartps_hello_world_example.c'
+' '
+'Building target: yolo_bsp_xuartps_hello_world_example_1.elf'
+'Invoking: ARM v8 gcc linker'
+aarch64-none-elf-gcc -Wl,-T -Wl,../src/lscript.ld -L../../yolo_bsp/psu_cortexa53_0/lib -o "yolo_bsp_xuartps_hello_world_example_1.elf"  ./src/xuartps_hello_world_example.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: yolo_bsp_xuartps_hello_world_example_1.elf'
+' '
+'Invoking: ARM v8 Print Size'
+aarch64-none-elf-size yolo_bsp_xuartps_hello_world_example_1.elf  |tee "yolo_bsp_xuartps_hello_world_example_1.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  35660	   2496	  20776	  58932	   e634	yolo_bsp_xuartps_hello_world_example_1.elf
+'Finished building: yolo_bsp_xuartps_hello_world_example_1.elf.size'
+' '
+
+19:22:44 Build Finished (took 997ms)
+

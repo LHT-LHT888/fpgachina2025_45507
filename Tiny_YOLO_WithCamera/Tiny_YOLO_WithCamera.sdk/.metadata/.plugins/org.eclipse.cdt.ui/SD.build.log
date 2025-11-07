@@ -1,0 +1,40 @@
+17:28:41 **** Incremental Build of configuration Debug for project SD ****
+make all 
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -I../../yolo_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:95:23: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+   sd_read(BIAS_0_NAME,(u32)group_0_biases,len);
+                       ^
+../src/helloworld.c:98:25: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+   sd_read(WEIGHT_0_NAME,(u32)group_0_weights,len);
+                         ^
+../src/helloworld.c:104:25: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+      sd_read(INPUT_NAME,(u32)layer_input,len);
+                         ^
+At top level:
+../src/helloworld.c:59:14: warning: 'fatfs' defined but not used [-Wunused-variable]
+ static FATFS fatfs;
+              ^~~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/sd_driver.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/sd_driver.o" -I../../yolo_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/sd_driver.d" -MT"src/sd_driver.o" -o "src/sd_driver.o" "../src/sd_driver.c"
+'Finished building: ../src/sd_driver.c'
+' '
+'Building target: SD.elf'
+'Invoking: ARM v8 gcc linker'
+aarch64-none-elf-gcc -Wl,-T -Wl,../src/lscript.ld -L../../yolo_bsp/psu_cortexa53_0/lib -o "SD.elf"  ./src/helloworld.o ./src/platform.o ./src/sd_driver.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+'Finished building target: SD.elf'
+' '
+'Invoking: ARM v8 Print Size'
+aarch64-none-elf-size SD.elf  |tee "SD.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 132068	   4632	  24416	 161116	  2755c	SD.elf
+'Finished building: SD.elf.size'
+' '
+
+17:28:46 Build Finished (took 4s.727ms)
+

@@ -1,0 +1,16 @@
+19:23:32 **** Incremental Build of configuration Debug for project yolo_bsp_xilffs_polled_example_1 ****
+make all 
+'Building file: ../src/xilffs_polled_example.c'
+'Invoking: ARM v8 32 Bit gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/xilffs_polled_example.o" -march=armv7-a -mfpu=vfpv3 -mfloat-abi=hard -I../../yolo_bsp/psu_cortexa53_0/include -MMD -MP -MF"src/xilffs_polled_example.d" -MT"src/xilffs_polled_example.o" -o "src/xilffs_polled_example.o" "../src/xilffs_polled_example.c"
+'Finished building: ../src/xilffs_polled_example.c'
+' '
+'Building target: yolo_bsp_xilffs_polled_example_1.elf'
+'Invoking: ARM v8 32 Bit gcc linker'
+arm-none-eabi-gcc -march=armv7-a -mfpu=vfpv3 -mfloat-abi=hard -Wl,-T -Wl,../src/lscript.ld -L../../yolo_bsp/psu_cortexa53_0/lib -o "yolo_bsp_xilffs_polled_example_1.elf"  ./src/xilffs_polled_example.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+d:/xilinx/sdk/2019.1/gnu/aarch32/nt/gcc-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/8.2.0/../../../../arm-none-eabi/bin/ld.exe: ../../yolo_bsp/psu_cortexa53_0/lib\libxil.a: error adding symbols: file format not recognized
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:38: yolo_bsp_xilffs_polled_example_1.elf] Error 1
+
+19:23:33 Build Finished (took 620ms)
+

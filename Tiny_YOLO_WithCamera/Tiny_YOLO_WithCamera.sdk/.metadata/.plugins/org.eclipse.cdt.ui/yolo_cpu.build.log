@@ -1,0 +1,58 @@
+19:22:37 **** Build of configuration Debug for project yolo_cpu ****
+make all 
+'Building file: ../src/convolutional_layer.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/convolutional_layer.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/convolutional_layer.d" -MT"src/convolutional_layer.o" -o "src/convolutional_layer.o" "../src/convolutional_layer.c"
+In file included from ../src/convolutional_layer.c:2:
+../../standalone_bsp_0/psu_cortexa53_0/include/xtime_l.h:87:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+'Finished building: ../src/convolutional_layer.c'
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+In file included from ../src/helloworld.c:54:
+../../standalone_bsp_0/psu_cortexa53_0/include/xtime_l.h:87:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/network.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/network.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/network.d" -MT"src/network.o" -o "src/network.o" "../src/network.c"
+In file included from ../src/network.c:2:
+../../standalone_bsp_0/psu_cortexa53_0/include/xtime_l.h:87:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+../src/network.c: In function 'forward_network':
+../src/network.c:56:6: warning: unused variable 'time_used' [-Wunused-variable]
+  int time_used;
+      ^~~~~~~~~
+../src/network.c:55:14: warning: unused variable 'tStart' [-Wunused-variable]
+  XTime tEnd, tStart;
+              ^~~~~~
+../src/network.c:55:8: warning: unused variable 'tEnd' [-Wunused-variable]
+  XTime tEnd, tStart;
+        ^~~~
+'Finished building: ../src/network.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v8 gcc compiler'
+aarch64-none-elf-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -I../../standalone_bsp_0/psu_cortexa53_0/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: yolo_cpu.elf'
+'Invoking: ARM v8 gcc linker'
+aarch64-none-elf-gcc -Wl,-T -Wl,../src/lscript.ld -L../../standalone_bsp_0/psu_cortexa53_0/lib -o "yolo_cpu.elf"  ./src/activations.o ./src/batchnorm_layer.o ./src/blas.o ./src/box.o ./src/convolutional_layer.o ./src/gemm.o ./src/helloworld.o ./src/im2col.o ./src/image.o ./src/maxpool_layer.o ./src/network.o ./src/parser.o ./src/platform.o ./src/route_layer.o ./src/upsample_layer.o ./src/utils.o ./src/yolo_layer.o   -lm -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+'Finished building target: yolo_cpu.elf'
+' '
+'Invoking: ARM v8 Print Size'
+aarch64-none-elf-size yolo_cpu.elf  |tee "yolo_cpu.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 120704	2081888	369111360	371313952	1621cd20	yolo_cpu.elf
+'Finished building: yolo_cpu.elf.size'
+' '
+
+19:22:40 Build Finished (took 2s.768ms)
+
